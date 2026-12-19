@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Binary Eye</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="eye" role="img" aria-label="An eye drawn in ones and zeros that follows your cursor or finger"></canvas>
+<p id="hint" aria-live="polite"></p>
+<div id="bar">
+  <label>Digit size <input id="detail" type="range" min="3" max="14" value="6"></label>
+  <button id="calib" type="button">Mark eyes</button>
+  <button id="load" type="button">Load image</button>
+  <button id="tilt" type="button" hidden>Tilt</button>
+  <input id="file" type="file" accept="image/*" hidden>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
